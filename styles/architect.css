@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+/* shared styles */
+
+.display-flex{
+    display: flex;
+}
+
+main > section {
+    margin: 130px 0;
+}
+
+/* btn style */
+.btn-primary{
+    border: none;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    background-color: #FF900E;
+    padding: 20px 25px;
+    margin-top: 20px;
+    
+}
+.btn-primary a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+
+/* dark 01*/
+.text-dark{
+    color: 000000;
+}
+/* dark 02*/
+.text-gray{
+    color: #424242;
+}
+/* dark 03*/
+.text-light-gray{
+    color: #727272;
+}
+.bg-light{
+    background-color: rgba(255, 144, 14, 0.1);
+}
+
+main {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+/* header style */
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-item {
+   list-style: none;
+    margin-right: 30px;
+    
+}
+.navbar-links a{
+    text-decoration: none;
+    font-weight: 500;
+    /* gap: 50px; */
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.navbar , .banner{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 20px 30px;
+}
+.brand{
+    font-size: 2.7rem;
+    font-weight: bold;
+}
+
+/* banner related style */
+
+.banner-content{
+    max-width: 860px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.banner-taitle{
+    font-size: 4rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 20px;
+}
+.banner-description{
+    font-size: 16px;
+    color: #727272;
+    line-height: 26px;
+    margin-bottom: 20px;
+}
+.banner-image {
+    width: 100%;
+}
+
+/* team and features style */
+.teams{
+    align-items: center;
+}
+.teams-images-container{
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+    gap: 20px;
+}
+.teams-images-container img {
+    width: 100%;
+}
+
+.our-features {
+    margin-left: 120px;
+    max-width: 537px;
+    
+}
+.Features{
+    font-size: 2.8rem;
+}
+#quick-list{
+    
+    font-weight: 500;
+    
+}
+#of-Our{
+    font-weight: bold;
+}
+.our-features p  {
+    margin-top: 15px;
+    line-height: 26px;
+    color: #727272;
+    
+}
+#Features {
+    color: #FF900E;
+    font-weight: 500;
+}
+
+/* responsive media query */
+
+@media screen and (max-width:576px) {
+    .navbar ,
+     .navbar-links ,
+     .teams {
+        flex-direction: column;
+    }
+    .teams-images-container {
+        grid-template-columns: repeat(1 , 1fr);
+        margin-bottom: 30px ;
+    }
+    .our-features {
+        margin-left: 20px;
+        
+    }
+    
+}
